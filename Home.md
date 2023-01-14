@@ -12,7 +12,7 @@ As the name suggests, this is a mass downloader for the sites listed above. It s
 
 # Cyberdrop-dl is not a recognized internal command
 
-This is most often caused by python not being included on path. Make sure you ticked the box for 'add python to path' during installation. (see above)
+This is most often caused by python not being included on path. Make sure you ticked the box for 'add python to path' during installation. (see the readme)
 
 If that didn't work, follow what another user did:
 
