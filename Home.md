@@ -18,6 +18,9 @@ If that didn't work, follow what another user did:
 
 "I don't know if this will help anyone having my issue, but after 2 reinstalls of python with path selected I was still receiving cyberdrop-dl not recognized error. So I ran python -m pip list -v , in cmd to see where cyperdrop was like was mentioned a few pages back. Then I went to AppData\Roaming\Python\Python310\site-packages and I removed the 2 cyperdrop folders that were in there. I then opened cmd and ran pip install cyberdrop-dl. Now the scraper works for me."
 
+If you are on mac, you may have to follow the steps on this page:
+https://techpp.com/2021/09/08/set-path-variable-in-macos-guide/
+
 
 # How do I add my forum login details to the program?
 
