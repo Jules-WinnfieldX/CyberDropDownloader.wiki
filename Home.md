@@ -34,3 +34,14 @@ Alternatively, after running Cyberdrop-DL once, you can put in the username and 
 # JDownloader2 Connection:
 
 In JDownloader2, go to settings, then MyJDownloader. Create an account then login, supply the credentials and the device name to Cyberdrop-DL
+
+
+# How to update:
+
+If you are using one of the provided start files, it should do so automatically, if it doesn't open up terminal or command prompt and do the following:
+
+`pip install --upgrade cyberdrop-dl`
+
+if you are on mac you may need to do the following:
+
+`pip3 install --upgrade cyberdrop-dl`
