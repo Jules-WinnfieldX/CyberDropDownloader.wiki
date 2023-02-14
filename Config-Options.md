@@ -253,6 +253,8 @@ When this is set to true, the program will set everything it scrapes to complete
 
 When this is set to true, the program will sort all downloads in the download folder using the schema provided in the rest of the sorting options
 
+Filename collisions are solved by renaming files, if you have three 1.jpg files they will become: "1.jpg", 1 "(1).jpg", "1 (2).jpg"
+
 ## sort_directory
 
 This is the output folder for sorted files
