@@ -1,0 +1,82 @@
+## Arguments
+If you know what you're doing, you can use the available options to adjust how the program runs.
+```
+$ cyberdrop-dl -h
+usage: cyberdrop-dl [-h] [-V] [-i INPUT_FILE] [-o OUTPUT_FOLDER] [--log-file LOG_FILE] [--threads THREADS] [--attempts ATTEMPTS] [--include-id] [--exclude-videos] [--exclude-images] [--exclude-audio] [--exclude-other] [--ignore-history] [--simpcity-username "USERNAME"] [--simpcity-password "PASSWORD"] [--skip SITE] [link ...]
+
+Bulk downloader for multiple file hosts
+
+positional arguments:
+  link                  link to content to download (passing multiple links is supported)
+
+optional arguments:
+-h, --help                show this help message and exit
+-V, --version             show program's version number and exit
+-i INPUT_FILE, --input-file INPUT_FILE             file containing links to download
+-o OUTPUT_FOLDER, --output-folder OUTPUT_FOLDER    folder to download files to
+
+--config-file 	                config file to read arguments from
+--db-file 	                history database file to write to
+--errored-urls-file             csv file to write failed download information to
+--log-file 	                log file to write to
+--output-last-forum-post-file 	the text file to output last scraped post from a forum thread for re-feeding into CDL
+--unsupported-urls-file 	the csv file to output unsupported links into
+
+--exclude-audio 	skip downloading of audio files
+--exclude-images 	skip downloading of image files
+--exclude-other 	skip downloading of images
+--exclude-videos 	skip downloading of video files
+--ignore-cache 	        this ignores previous runs cached scrape history
+--ignore-history 	this ignores previous download history
+--skip 	                this removes host links from downloads
+
+--allow-insecure-connections 	        allows insecure connections from content hosts
+--attempts 	                        number of attempts to download each file
+--block-sub-folders 	                block sub folders from being created
+--disable-attempt-limit 	        disables the attempt limitation
+--include-id 	                        include the ID in the download folder name
+--skip-download-mark-completed 	        sets the scraped files as downloaded without downloading
+--output-errored-urls 	                sets the failed urls to be output to the errored urls file
+--output-unsupported-urls 	        sets the unsupported urls to be output to the unsupported urls file
+--proxy 	                        HTTP/HTTPS proxy used for downloading, format [protocal]://[ip]:[port]
+--remove-bunker-identifier 	        removes the bunkr added identifier from output filenames
+--required-free-space 	                required free space (in gigabytes) for the program to run
+--simultaneous-downloads-per-domain 	number of simultaneous downloads to use per domain
+
+--sort-downloads 	sorts downloaded files after downloads have finished
+--sort-directory 	folder to download files to
+--sorted-audio 	        schema to sort audio
+--sorted-images 	schema to sort images
+--sorted-others 	schema to sort other
+--sorted-videos 	schema to sort videos
+
+--connection-timeout 	number of seconds to wait attempting to connect to a URL during the downloading phase
+--ratelimit 	        this applies to requests made in the program during scraping, the number you provide is in requests/seconds
+--throttle 	        this is a throttle between requests during the downloading phase, the number is in seconds
+
+--output-last-forum-post 	outputs the last post of a forum scrape to use as a starting point for future runs
+--separate-posts 	        separates forum scraping into folders by post number
+	
+--pixeldrain-api-key 	        api key for premium pixeldrain
+--simpcity-password 	        password to login to simpcity
+--simpcity-username 	        username to login to simpcity
+--socialmediagirls-password 	password to login to socialmediagirls
+--socialmediagirls-username 	username to login to socialmediagirls
+--xbunker-password 	        password to login to xbunker
+--xbunker-username 	        username to login to xbunker
+
+--apply-jdownloader 	enables sending unsupported URLs to a running jdownloader2 instance to download
+--jdownloader-username 	username to login to jdownloader
+--jdownloader-password 	password to login to jdownloader
+--jdownloader-device 	device name to login to for jdownloader
+
+--dont-show-overall-progress 	Removes overall progress section while downloading
+--dont-show-forum-progress 	Removes forum progress section while downloading
+--dont-show-thread-progress 	Removes thread progress section while downloading
+--dont-show-domain-progress 	Removes domain progress section while downloading
+--dont-show-album-progress 	Removes album progress section while downloading
+--dont-show-file-progress 	Removes file progress section while downloading
+
+```
+
+You can read more about all of these options [here](https://github.com/Jules-WinnfieldX/CyberDropDownloader/wiki/Config-Options). As they directly correlate with the config options.
