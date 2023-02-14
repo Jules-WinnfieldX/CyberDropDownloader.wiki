@@ -19,8 +19,8 @@ optional arguments:
 --db-file 	                history database file to write to
 --errored-urls-file             csv file to write failed download information to
 --log-file 	                log file to write to
---output-last-forum-post-file 	the text file to output last scraped post from a forum thread for re-feeding into CDL
---unsupported-urls-file 	the csv file to output unsupported links into
+--output-last-forum-post-file 	text file to output last scraped post from a forum thread for re-feeding into CDL
+--unsupported-urls-file 	csv file to output unsupported links into
 
 --exclude-audio 	skip downloading of audio files
 --exclude-images 	skip downloading of image files
@@ -70,12 +70,12 @@ optional arguments:
 --jdownloader-password 	password to login to jdownloader
 --jdownloader-device 	device name to login to for jdownloader
 
---dont-show-overall-progress 	Removes overall progress section while downloading
---dont-show-forum-progress 	Removes forum progress section while downloading
---dont-show-thread-progress 	Removes thread progress section while downloading
---dont-show-domain-progress 	Removes domain progress section while downloading
---dont-show-album-progress 	Removes album progress section while downloading
---dont-show-file-progress 	Removes file progress section while downloading
+--dont-show-overall-progress 	removes overall progress section while downloading
+--dont-show-forum-progress 	removes forum progress section while downloading
+--dont-show-thread-progress 	removes thread progress section while downloading
+--dont-show-domain-progress 	removes domain progress section while downloading
+--dont-show-album-progress 	removes album progress section while downloading
+--dont-show-file-progress 	removes file progress section while downloading
 
 ```
 
