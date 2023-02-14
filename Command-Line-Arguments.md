@@ -10,8 +10,8 @@ positional arguments:
   link                  link to content to download (passing multiple links is supported)
 
 optional arguments:
--h, --help                show this help message and exit
--V, --version             show program's version number and exit
+-h, --help                                         show this help message and exit
+-V, --version                                      show program's version number and exit
 -i INPUT_FILE, --input-file INPUT_FILE             file containing links to download
 -o OUTPUT_FOLDER, --output-folder OUTPUT_FOLDER    folder to download files to
 
