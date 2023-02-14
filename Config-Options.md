@@ -118,7 +118,7 @@ When this is set to true, the program will ignore it's download history. It will
 
 Entries into skip_hosts will tell the program specific sites to ignore while scraping (and subsequently downloading). 
 
-The current available options for this are: `"anonfiles", "bunkr", "coomer.party", "cyberdrop",
+The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "cyberdrop",
                                              "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile",
                                              "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "kemono.party",
                                              "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg",
