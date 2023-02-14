@@ -17,11 +17,13 @@ https://techpp.com/2021/09/08/set-path-variable-in-macos-guide/
 
 # How do I add my forum login details to the program?
 
+After running Cyberdrop-DL once, you can put in the username and password into the config.yaml file, and change Apply_Config to true.
+
 *Simpcity is used as an example here.
-If you are running it from the command line you add the --simpcity-username and --simpcity-password arguments. If you are running from a start file you change the line that just says `cyberdrop-dl` to read `cyberdrop-dl --simpcity-username "USERNAME" --simpcity-password "PASSWORD"`
+Alternatively, If you are running it from the command line you add the --simpcity-username and --simpcity-password arguments. If you are running from a start file you change the line that just says `cyberdrop-dl` to read `cyberdrop-dl --simpcity-username "USERNAME" --simpcity-password "PASSWORD"`
 
 
-Alternatively, after running Cyberdrop-DL once, you can put in the username and password into the config.yaml file, and change Apply_Config to true.
+
 
 
 # JDownloader2 Connection:
