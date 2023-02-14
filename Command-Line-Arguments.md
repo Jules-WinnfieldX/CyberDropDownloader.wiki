@@ -1,5 +1,8 @@
 ## Arguments
 If you know what you're doing, you can use the available options to adjust how the program runs.
+
+You can read more about all of these options [here](https://github.com/Jules-WinnfieldX/CyberDropDownloader/wiki/Config-Options). As they directly correlate with the config options.
+
 ```
 $ cyberdrop-dl -h
 usage: cyberdrop-dl [-h] [-V] [-i INPUT_FILE] [-o OUTPUT_FOLDER] [--log-file LOG_FILE] [--threads THREADS] [--attempts ATTEMPTS] [--include-id] [--exclude-videos] [--exclude-images] [--exclude-audio] [--exclude-other] [--ignore-history] [--simpcity-username "USERNAME"] [--simpcity-password "PASSWORD"] [--skip SITE] [link ...]
@@ -78,5 +81,3 @@ optional arguments:
 --dont-show-file-progress 	removes file progress section while downloading
 
 ```
-
-You can read more about all of these options [here](https://github.com/Jules-WinnfieldX/CyberDropDownloader/wiki/Config-Options). As they directly correlate with the config options.
