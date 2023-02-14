@@ -1,0 +1,286 @@
+# Apply Config
+
+When set to true, the program will use all the options specified in the config file.
+
+***
+
+# Authentication
+## pixeldrain_api_key
+
+If you have a premium pixeldrain account, you can create an API key to use for downloading with Cyberdrop-DL. You can do that [here](https://pixeldrain.com/user/api_keys). Giving this key to Cyberdrop-DL will allow it to use your premium status to download files for you.
+
+## simpcity_username & simpcity_password
+
+You can provide your forum login (required for forum scraping) to the program to allow forum scraping (scrape all the contained links in a thread). 
+
+To avoid issues credentials should be provided with single quotes:
+```
+      simpcity_password: 'test-password'
+      simpcity_username: 'test-account'
+```
+
+
+## socialmediagirls_username & socialmediagirls_password
+
+You can provide your forum login (required for forum scraping) to the program to allow forum scraping (scrape all the contained links in a thread). 
+
+To avoid issues credentials should be provided with single quotes:
+```
+      socialmediagirls_password: 'test-password'
+      socialmediagirls_username: 'test-account'
+```
+
+## xbunker_username & xbunker_password
+
+You can provide your forum login (required for forum scraping) to the program to allow forum scraping (scrape all the contained links in a thread). 
+
+To avoid issues credentials should be provided with single quotes:
+```
+      xbunker_password: 'test-password'
+      xbunker_username: 'test-account'
+```
+
+***
+
+# Files
+## db_file
+
+This will be the name of the sqlite3 file that is generated to store download and caching history. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/download_history.sqlite`
+
+## errored_urls_file
+
+This will be the name of the csv file that is generated to store errored download information. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/Errored_URLs.csv`
+
+## input_file
+
+This will be the name of the text file that is read to determine what URLs to download. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/URLs.txt`
+
+All links entered into the URLs.txt file need to be complete (contain https://).
+
+## log_file
+
+This will be the name of the text file that is generated to store runtime information from Cyberdrop-DL. You will be asked for this with issue submissions. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/downloader.log`
+
+## output_folder
+
+This will be the name of the directory that Cyberdrop-DL will download files to. It can be provided as a simple folder name (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/downloads`
+
+## output_last_forum_post_file
+
+This will be the name of the text file that is generated to store the last scraped post from a forum thread. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/URLs_last_post.txt`
+
+This file can be used to replace the URLs.txt file so you can start off scraping where you last scraped to in the event of new posts.
+
+## unsupported_urls_file
+
+This will be the name of the csv file that is generated to store unsupported links that the program comes across. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/Unsupported_URLs.csv`
+
+***
+
+# Forum_Options
+## output_last_forum_post
+
+When this is set to true, Cyberdrop-DL will output the last scraped post url for every thread it goes through to the file specified in output_last_forum_post_file.
+
+## separate_posts
+
+When this is set to true, Cyberdrop-DL will split the scraped downloads from forum threads by post. This means for post number 96545 it'll output everything it downloads from links in that post to a folder entitled post-96545 in the threads folder.
+
+***
+
+# Ignore
+## exclude_audio
+
+When this is set to true, Cyberdrop-DL will skip downloading any post that is an audio file. This is currently defined as any of the following file extensions: `'.mp3', '.flac', '.wav', '.m4a'`
+
+## exclude_images
+
+When this is set to true, Cyberdrop-DL will skip downloading any post that is an image file. This is currently defined as any of the following file extensions: `'.jpg', '.jpeg', '.png', '.gif', '.gifv', '.webp', '.jpe', '.svg', '.jfif', '.tif', '.tiff', '.jif'`
+
+## exclude_videos
+
+When this is set to true, Cyberdrop-DL will skip downloading any post that is a video file. This is currently defined as any of the following file extensions: `'.mpeg', '.avchd', '.webm', '.mpv', '.swf', '.avi', '.m4p', '.wmv', '.mp2', '.m4v', '.qt', '.mpe', '.mp4', '.flv', '.mov', '.mpg', '.ogg', '.mkv', '.mts', '.ts', '.f4v'`
+
+## exclude_videos
+
+When this is set to true, Cyberdrop-DL will skip downloading any post that is an "other" file. This is currently defined as any extension that does not fall in one of the other categories. An example of this would be a '.zip' file.
+
+## ignore_cache
+
+When this is set to true, the program will ignore it's cache and do a fresh scrape. The cache currently only applies to Kemono and Coomer.
+
+
+## ignore_history
+
+When this is set to true, the program will ignore it's download history. It will allow the program to download files it has already downloaded in the past. The download history applies to all sites.
+
+## skip_hosts
+
+Entries into skip_hosts will tell the program specific sites to ignore while scraping (and subsequently downloading). 
+
+The current available options for this are: `"anonfiles", "bunkr", "coomer.party", "cyberdrop",
+                                             "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile",
+                                             "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "kemono.party",
+                                             "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg",
+                                             "saint", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+
+If you wanted to skip erome and gfycat links you'd set `skip_hosts: ['erome', 'gfycat']`
+
+***
+
+# JDownloader
+## apply_jdownloader
+
+When this is set to true, the program will send unsupported links to jdownloader to be downloaded. It will also send the download path.
+
+## jdownloader_device
+
+Under JDownloader 2 settings -> MyJDownloader
+
+You will set an email, password, and device name (then connect). You will put the device name here. 
+
+## jdownloader_username
+
+Under JDownloader 2 settings -> MyJDownloader
+
+You will set an email, password, and device name (then connect). You will put the email here. 
+
+## jdownloader_password
+
+Under JDownloader 2 settings -> MyJDownloader
+
+You will set an email, password, and device name (then connect). You will put the password here. 
+
+***
+
+# Progress_Options
+
+## dont_show_album_progress
+
+When this is set to true, the album panel during downloading will be hidden.
+
+## dont_show_domain_progress
+
+When this is set to true, the domain panel during downloading will be hidden.
+
+## dont_show_file_progress
+
+When this is set to true, the file panel during downloading will be hidden.
+
+## dont_show_forum_progress
+
+When this is set to true, the forum panel during downloading will be hidden.
+
+## dont_show_overall_progress
+
+When this is set to true, the overall panel during downloading will be hidden.
+
+## dont_show_thread_progress
+
+When this is set to true, the thread panel during downloading will be hidden.
+
+***
+
+# Ratelimiting
+## connection_timeout
+
+This is how many seconds the program will wait while trying to connect to a URL before abandoning.
+
+## ratelimit
+
+This will set the rate-limiter to requests made in the program during scraping, the number you provide is in requests/seconds.
+
+## throttle
+
+The default time to wait between HTTP requests to a each domain.
+
+***
+
+# Runtime
+
+## allow_insecure_connections
+
+Setting this to true disables SSL and certificate verification when downloading.
+
+## attempts
+
+This is the number of attempts the program will make to download each file.
+
+## block_sub_folders
+
+This stops the program from making sub-directories while downloading. It'll only be one level deep within the download directory.
+
+## disable_attempt_limit
+
+When this is set to true, the program will try infinitely to download a file. 
+
+## include_id
+
+When this is set to true, the program will use part of the URL as a part of the file directory (only applies to certain sites), this can be useful when you want to keep separate albums with the same name.
+
+## output_errored_urls
+
+When this is set to true, the program will output errored urls while downloading to the errored_urls_file.
+
+## output_unsupported_urls
+
+When this is set to true, the program will output unsupported urls while scraping to the unsupported_urls_file.
+
+## proxy 
+
+Optional HTTP/HTTPS proxy used for downloading, format [protocal]://[ip]:[port]
+
+## remove_bunkr_identifier
+
+All files hosted on bunkr add an ID to the filename. For example, 1.jpg becomes 1-bfdhejde.jpg. When this is set to true, the program will remove the ID and correct to the original filename.
+
+## required_free_space
+
+This is the amount of space required (in GB) for the program to be allowed to run/continue downloading
+
+## simultaneous_downloads_per_domain
+
+This is the number of simultaneous downloads the program is allowed to download per domain. Anonfiles, Bunkr, and Pixeldrain are hard limited to 2 no matter what this value is. Setting this value to 0 will set this to the number of threads your computer has.
+
+## skip_download_mark_completed
+
+When this is set to true, the program will set everything it scrapes to completed in the DB and won't download the files. This can be used to avoid specific albums that may repeat across sites.
+
+***
+
+# Sorting
+## sort_downloads
+
+When this is set to true, the program will sort all downloads in the download folder using the schema provided in the rest of the sorting options
+
+## sort_directory
+
+This is the output folder for sorted files
+
+## sorted_audio
+
+This is used to denote the location where you want audio files to be sorted to. This can be any directory.
+
+When `{sort_dir}` is used in the directory name, it will be replaced with what is provided by sort_directory.
+When `{base_dir}` is used in the directory name, it will be replaced with the highest folder name being handled in the downloads directory (For a thread, it'll replace with the thread name)
+
+## sorted_images
+
+This is used to denote the location where you want image files to be sorted to. This can be any directory.
+
+When `{sort_dir}` is used in the directory name, it will be replaced with what is provided by sort_directory.
+When `{base_dir}` is used in the directory name, it will be replaced with the highest folder name being handled in the downloads directory (For a thread, it'll replace with the thread name)
+
+## sorted_others
+
+This is used to denote the location where you want other files to be sorted to. This can be any directory.
+
+When `{sort_dir}` is used in the directory name, it will be replaced with what is provided by sort_directory.
+When `{base_dir}` is used in the directory name, it will be replaced with the highest folder name being handled in the downloads directory (For a thread, it'll replace with the thread name)
+
+## sorted_videos
+
+This is used to denote the location where you want video files to be sorted to. This can be any directory.
+
+When `{sort_dir}` is used in the directory name, it will be replaced with what is provided by sort_directory.
+When `{base_dir}` is used in the directory name, it will be replaced with the highest folder name being handled in the downloads directory (For a thread, it'll replace with the thread name)
