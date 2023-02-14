@@ -26,9 +26,9 @@ optional arguments:
 --exclude-images 	skip downloading of image files
 --exclude-other 	skip downloading of images
 --exclude-videos 	skip downloading of video files
---ignore-cache 	        this ignores previous runs cached scrape history
---ignore-history 	this ignores previous download history
---skip 	                this removes host links from downloads
+--ignore-cache 	        ignores previous runs cached scrape history
+--ignore-history 	ignores previous download history
+--skip 	                removes host links from downloads
 
 --allow-insecure-connections 	        allows insecure connections from content hosts
 --attempts 	                        number of attempts to download each file
