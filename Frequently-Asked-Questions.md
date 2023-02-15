@@ -2,6 +2,9 @@
 
 As the name suggests, this is a mass downloader for the sites listed above. It supports resumable downloading (you can close and reopen the program at any time and it will pick up where it left off).
 
+# The screen is flickering when downloading
+
+You can likely blame microsoft for this one and how ancient the traditional command prompt is. If you are windows 10 I highly suggest you install and use Windows Terminal to run Cyberdrop-DL. Terminal is the default on Windows 11. For those on a version of windows lower than windows 10, or for those than don't wish to install a new application, enable `--hide-new-progress` or set `hide_new_progress` to true in the config. This will go back to a more traditional download screen like that which was seen in V3. 
 
 # Cyberdrop-dl is not a recognized internal command
 
