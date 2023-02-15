@@ -154,6 +154,9 @@ You will set an email, password, and device name (then connect). You will put th
 ***
 
 # Progress_Options
+## hide_new_progress
+
+This can be used to go back to a less colorful, simpler progress monitoring page that uses tqdm.
 
 ## dont_show_album_progress
 
