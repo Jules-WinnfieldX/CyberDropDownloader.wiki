@@ -101,7 +101,7 @@ When this is set to true, Cyberdrop-DL will skip downloading any post that is an
 
 When this is set to true, Cyberdrop-DL will skip downloading any post that is a video file. This is currently defined as any of the following file extensions: `'.mpeg', '.avchd', '.webm', '.mpv', '.swf', '.avi', '.m4p', '.wmv', '.mp2', '.m4v', '.qt', '.mpe', '.mp4', '.flv', '.mov', '.mpg', '.ogg', '.mkv', '.mts', '.ts', '.f4v'`
 
-## exclude_videos
+## exclude_other
 
 When this is set to true, Cyberdrop-DL will skip downloading any post that is an "other" file. This is currently defined as any extension that does not fall in one of the other categories. An example of this would be a '.zip' file.
 
