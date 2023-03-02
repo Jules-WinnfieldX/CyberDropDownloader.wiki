@@ -182,6 +182,10 @@ When this is set to true, the overall panel during downloading will be hidden.
 
 When this is set to true, the thread panel during downloading will be hidden.
 
+## refresh_rate
+
+Controls the refresh rate of the progress table
+
 ***
 
 # Ratelimiting
