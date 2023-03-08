@@ -114,15 +114,29 @@ When this is set to true, the program will ignore it's cache and do a fresh scra
 
 When this is set to true, the program will ignore it's download history. It will allow the program to download files it has already downloaded in the past. The download history applies to all sites.
 
+## only_hosts
+
+Entries into skip_hosts will tell the program specific sites to exclusively scrape (and subsequently download from). 
+
+The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "cyberdrop",
+                                             "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile",
+                                             "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish",
+                                             "gallery.deltaporno.com", "kemono.party",
+                                             "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg",
+                                             "saint", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+
+If you wanted to only download from erome and gfycat links you'd set `only_hosts: ['erome', 'gfycat']`
+
 ## skip_hosts
 
 Entries into skip_hosts will tell the program specific sites to ignore while scraping (and subsequently downloading). 
 
 The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "cyberdrop",
                                              "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile",
-                                             "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "kemono.party",
+                                             "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish",
+                                             "gallery.deltaporno.com", "kemono.party",
                                              "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg",
-                                             "saint", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+                                             "saint", "simpcity", "socialmediagirls", "xbunker", "xbunkr""`
 
 If you wanted to skip erome and gfycat links you'd set `skip_hosts: ['erome', 'gfycat']`
 
