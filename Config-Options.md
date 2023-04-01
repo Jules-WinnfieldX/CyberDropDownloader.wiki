@@ -172,27 +172,27 @@ You will set an email, password, and device name (then connect). You will put th
 
 This can be used to go back to a less colorful, simpler progress monitoring page that uses tqdm.
 
-## dont_show_album_progress
+## hide_album_progress
 
 When this is set to true, the album panel during downloading will be hidden.
 
-## dont_show_domain_progress
+## hide_domain_progress
 
 When this is set to true, the domain panel during downloading will be hidden.
 
-## dont_show_file_progress
+## hide_file_progress
 
 When this is set to true, the file panel during downloading will be hidden.
 
-## dont_show_forum_progress
+## hide_forum_progress
 
 When this is set to true, the forum panel during downloading will be hidden.
 
-## dont_show_overall_progress
+## hide_overall_progress
 
 When this is set to true, the overall panel during downloading will be hidden.
 
-## dont_show_thread_progress
+## hide_thread_progress
 
 When this is set to true, the thread panel during downloading will be hidden.
 
