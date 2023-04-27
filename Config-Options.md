@@ -13,6 +13,16 @@ If you have a premium gofile account, you can getan API token to use for downloa
 
 If you have a premium pixeldrain account, you can create an API key to use for downloading with Cyberdrop-DL. You can do that [here](https://pixeldrain.com/user/api_keys). Giving this key to Cyberdrop-DL will allow it to use your premium status to download files for you.
 
+## nudostar_username & nudostar_password
+
+You can provide your forum login (required for forum scraping) to the program to allow forum scraping (scrape all the contained links in a thread). 
+
+To avoid issues credentials should be provided with single quotes:
+```
+      nudostar_password: 'test-password'
+      nudostar_username: 'test-account'
+```
+
 ## simpcity_username & simpcity_password
 
 You can provide your forum login (required for forum scraping) to the program to allow forum scraping (scrape all the contained links in a thread). 
