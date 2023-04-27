@@ -63,6 +63,8 @@ optional arguments:
 
 --gofile-api-key 	        api key for premium gofile
 --pixeldrain-api-key 	        api key for premium pixeldrain
+--nudostar-password 	        password to login to nudostar
+--nudostar-username 	        username to login to nudostar
 --simpcity-password 	        password to login to simpcity
 --simpcity-username 	        username to login to simpcity
 --socialmediagirls-password 	password to login to socialmediagirls
