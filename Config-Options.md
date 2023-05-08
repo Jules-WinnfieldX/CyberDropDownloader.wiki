@@ -96,6 +96,10 @@ This will be the name of the csv file that is generated to store unsupported lin
 
 When this is set to true, Cyberdrop-DL will output the last scraped post url for every thread it goes through to the file specified in output_last_forum_post_file.
 
+## scrape_single_post
+
+When this is set to true, Cyberdrop-DL only scrape a single forum post. If a post-# isn't provided in the URL it will be the first post in the thread.
+
 ## separate_posts
 
 When this is set to true, Cyberdrop-DL will split the scraped downloads from forum threads by post. This means for post number 96545 it'll output everything it downloads from links in that post to a folder entitled post-96545 in the threads folder.
