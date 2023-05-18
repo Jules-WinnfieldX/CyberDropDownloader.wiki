@@ -257,6 +257,20 @@ When this is set to true, the program will try infinitely to download a file.
 
 When this is set to true, the program will use part of the URL as a part of the file directory (only applies to certain sites), this can be useful when you want to keep separate albums with the same name.
 
+## max_concurrent_threads
+
+When this is set to a non-zero value, it'll limit the number of forum threads that are downloaded simultaneously. (Loose files, counts as a singular forum thread)
+
+## max_concurrent_domains
+
+When this is set to a non-zero value, it'll limit the number of domains that are downloaded simultaneously.
+
+**WARNING** Setting this value will break domain downloads across forum threads. If a domain is under two threads, and this is set, they both count towards this limit.
+
+## max_concurrent_albums
+
+When this is set to a non-zero value, it'll limit the number of albums that are downloaded simultaneously.
+
 ## output_errored_urls
 
 When this is set to true, the program will output errored urls while downloading to the errored_urls_file.
@@ -276,10 +290,6 @@ All files hosted on bunkr add an ID to the filename. For example, 1.jpg becomes 
 ## required_free_space
 
 This is the amount of space required (in GB) for the program to be allowed to run/continue downloading
-
-## simultaneous_downloads_per_domain
-
-This is the number of simultaneous downloads the program is allowed to download per domain. Anonfiles, Bunkr, and Pixeldrain are hard limited to 2 no matter what this value is. Setting this value to 0 will set this to the number of threads your computer has.
 
 ## skip_download_mark_completed
 
