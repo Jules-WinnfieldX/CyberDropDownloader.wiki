@@ -271,6 +271,10 @@ When this is set to a non-zero value, it'll limit the number of domains that are
 
 When this is set to a non-zero value, it'll limit the number of albums that are downloaded simultaneously.
 
+## max_concurrent_downloads_per_domain
+
+This limits the number of simultaneous downloads per domain (default is 4 per domain). Some domains have restrictions that cannot be changed due to rate limiting, this will not always be followed.
+
 ## output_errored_urls
 
 When this is set to true, the program will output errored urls while downloading to the errored_urls_file.
