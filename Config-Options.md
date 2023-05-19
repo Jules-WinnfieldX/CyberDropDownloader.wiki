@@ -61,9 +61,13 @@ To avoid issues credentials should be provided with single quotes:
 
 This will be the name of the sqlite3 file that is generated to store download and caching history. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/download_history.sqlite`
 
-## errored_urls_file
+## errored_download_urls_file
 
-This will be the name of the csv file that is generated to store errored download information. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/Errored_URLs.csv`
+This will be the name of the csv file that is generated to store errored download information. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/Errored_Download_URLs.csv`
+
+## errored_scrape_urls_file
+
+This will be the name of the csv file that is generated to store errored scrapeinformation. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/Errored_Scrape_URLs.csv`
 
 ## input_file
 
