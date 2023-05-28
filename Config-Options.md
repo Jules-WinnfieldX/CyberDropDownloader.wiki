@@ -7,7 +7,11 @@ When set to true, the program will use all the options specified in the config f
 # Authentication
 ## gofile_api_key
 
-If you have a premium gofile account, you can getan API token to use for downloading with Cyberdrop-DL. You can do that [here](https://gofile.io/myProfile). Giving this key to Cyberdrop-DL will allow it to use your premium status to download files for you.
+If you have a premium gofile account, you can get an API token to use for downloading with Cyberdrop-DL. You can do that [here](https://gofile.io/myProfile). Giving this key to Cyberdrop-DL will allow it to use your premium status to download files for you.
+
+## gofile_website_token
+
+Allows you to manually specify the website token used to scrape gofile.
 
 ## pixeldrain_api_key
 
