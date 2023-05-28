@@ -67,6 +67,7 @@ optional arguments:
 --separate-posts 	        separates forum scraping into folders by post number
 
 --gofile-api-key 	        api key for premium gofile
+--gofile-website-token 	        website token for gofile (not needed by default)
 --pixeldrain-api-key 	        api key for premium pixeldrain
 --nudostar-password 	        password to login to nudostar
 --nudostar-username 	        username to login to nudostar
