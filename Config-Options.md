@@ -261,6 +261,66 @@ This stops the program from making sub-directories while downloading. It'll only
 
 When this is set to true, the program will try infinitely to download a file. 
 
+## filesize_maximum_images
+
+This specifies that maximum file size that Cyberdrop-DL is allowed to download for images. 0 default is no limit. This is measured in bytes.
+
+1 kb = 1024 bytes
+
+1 mb = 1048576 bytes
+
+1 gb = 1073741824 bytes
+
+## filesize_maximum_videos
+
+This specifies that maximum file size that Cyberdrop-DL is allowed to download for videos. 0 default is no limit. This is measured in bytes.
+
+1 kb = 1024 bytes
+
+1 mb = 1048576 bytes
+
+1 gb = 1073741824 bytes
+
+## filesize_maximum_other
+
+This specifies that maximum file size that Cyberdrop-DL is allowed to download for other file types. 0 default is no limit. This is measured in bytes.
+
+1 kb = 1024 bytes
+
+1 mb = 1048576 bytes
+
+1 gb = 1073741824 bytes
+
+## filesize_minimum_images
+
+This specifies that minimum file size that Cyberdrop-DL is allowed to download for images. 0 default is no limit. This is measured in bytes.
+
+1 kb = 1024 bytes
+
+1 mb = 1048576 bytes
+
+1 gb = 1073741824 bytes
+
+## filesize_minimum_videos
+
+This specifies that minimum file size that Cyberdrop-DL is allowed to download for videos. 0 default is no limit. This is measured in bytes.
+
+1 kb = 1024 bytes
+
+1 mb = 1048576 bytes
+
+1 gb = 1073741824 bytes
+
+## filesize_minimum_other
+
+This specifies that minimum file size that Cyberdrop-DL is allowed to download for other file types. 0 default is no limit. This is measured in bytes.
+
+1 kb = 1024 bytes
+
+1 mb = 1048576 bytes
+
+1 gb = 1073741824 bytes
+
 ## include_id
 
 When this is set to true, the program will use part of the URL as a part of the file directory (only applies to certain sites), this can be useful when you want to keep separate albums with the same name.
