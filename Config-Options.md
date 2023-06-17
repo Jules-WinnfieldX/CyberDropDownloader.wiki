@@ -97,6 +97,10 @@ This file can be used to replace the URLs.txt file so you can start off scraping
 
 This will be the name of the csv file that is generated to store unsupported links that the program comes across. It can be provided as a simple filename (as the default is) and will be put in the same folder as where you are running Cyberdrop-DL, or you can specify a path such as `c:/Unsupported_URLs.csv`
 
+## variable_cache_file
+
+Cyberdrop-DL will use this file to store some internal variables in that will be accessed by the program.
+
 ***
 
 # Forum_Options
@@ -236,6 +240,10 @@ This is how many seconds the program will wait while trying to connect to a URL 
 ## ratelimit
 
 This will set the rate-limiter to requests made in the program during scraping, the number you provide is in requests/seconds.
+
+## read_timeout
+
+This is the number of seconds cyberdrop-dl will wait before abandoning a connection when it's in the read stage (only during downloads). When a connection is abandoned it will be retried, the retry count will only increase if the size of the partial file did not increase in the last attempt.
 
 ## throttle
 
