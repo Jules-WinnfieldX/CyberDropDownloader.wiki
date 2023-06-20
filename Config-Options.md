@@ -161,12 +161,7 @@ If you wanted to only download from erome and gfycat links you'd set `only_hosts
 
 Entries into skip_hosts will tell the program specific sites to ignore while scraping (and subsequently downloading). 
 
-The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "cyberdrop",
-                                             "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile",
-                                             "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish",
-                                             "gallery.deltaporno.com", "kemono.party",
-                                             "lovefap", "nsfw.xxx", "nudostar", "pimpandhost", "pixeldrain", "pixl.li", "postimg",
-                                             "saint", "simpcity", "socialmediagirls", "xbunker", "xbunkr""`
+The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "coomer.su", "cyberdrop", "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gallery.deltaporno.com", "gofile", "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "jpg.fishing", "jpg.pet", "kemono.party", "lovefap", "nsfw.xxx", "nudostar", "pimpandhost", "pixeldrain", "pixl.li", "postimg", "saint", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
 
 If you wanted to skip erome and gfycat links you'd set `skip_hosts: ['erome', 'gfycat']`
 
@@ -350,6 +345,14 @@ When this is set to a non-zero value, it'll limit the number of albums that are 
 ## max_concurrent_downloads_per_domain
 
 This limits the number of simultaneous downloads per domain (default is 4 per domain). Some domains have restrictions that cannot be changed due to rate limiting, this will not always be followed.
+
+## max_filename_length
+
+The length to which Cyberdrop-DL will trim filenames. This doesn't take into account file collision avoidance through bracketed integer iteration (`1 (1).jpg`)
+
+## max_folder_name_length
+
+The length to which Cyberdrop-DL will trim folder names.
 
 ## output_errored_urls
 
