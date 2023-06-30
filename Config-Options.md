@@ -148,12 +148,8 @@ When this is set to true, the program will ignore it's download history. It will
 
 Entries into skip_hosts will tell the program specific sites to exclusively scrape (and subsequently download from). 
 
-The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "cyberdrop",
-                                             "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile",
-                                             "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish",
-                                             "gallery.deltaporno.com", "kemono.party",
-                                             "lovefap", "nsfw.xxx", "nudostar", "pimpandhost", "pixeldrain", "pixl.li", "postimg",
-                                             "saint", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "coomer.su", "cyberdrop", "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile", "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "jpg.fishing", "jpg.pet", "gallery.deltaporno.com", "kemono.party", "kemono.su", "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg", "saint", "nudostar", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+
 
 If you wanted to only download from erome and gfycat links you'd set `only_hosts: ['erome', 'gfycat']`
 
@@ -161,7 +157,8 @@ If you wanted to only download from erome and gfycat links you'd set `only_hosts
 
 Entries into skip_hosts will tell the program specific sites to ignore while scraping (and subsequently downloading). 
 
-The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "coomer.su", "cyberdrop", "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gallery.deltaporno.com", "gofile", "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "jpg.fishing", "jpg.pet", "kemono.party", "lovefap", "nsfw.xxx", "nudostar", "pimpandhost", "pixeldrain", "pixl.li", "postimg", "saint", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "coomer.su", "cyberdrop", "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile", "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "jpg.fishing", "jpg.pet", "gallery.deltaporno.com", "kemono.party", "kemono.su", "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg", "saint", "nudostar", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+
 
 If you wanted to skip erome and gfycat links you'd set `skip_hosts: ['erome', 'gfycat']`
 
