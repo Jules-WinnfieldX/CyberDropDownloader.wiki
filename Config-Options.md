@@ -162,6 +162,10 @@ The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "
 
 If you wanted to skip erome and gfycat links you'd set `skip_hosts: ['erome', 'gfycat']`
 
+## skip_coomer_ads
+
+Enabling this, will remove advertisements for other models pages from scrapes of a profile.
+
 ***
 
 # JDownloader
