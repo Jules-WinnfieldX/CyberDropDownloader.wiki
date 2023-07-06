@@ -31,15 +31,13 @@ To avoid issues credentials should be provided with single quotes:
       nudostar_username: 'test-account'
 ```
 
-## reddit_personal_use_script & reddit_secret & reddit_username & reddit_password
+## reddit_personal_use_script & reddit_secret
 
 If you want to scrape reddit content, you need to supply all four of these items. You can generate the client id and secret here: https://www.reddit.com/prefs/apps
 
 ```
-      reddit_password: 'test-password'
       reddit_personal_use_script: 'test_client_id'
       reddit_secret: 'test_reddit_secret
-      reddit_username: 'test-account'
 ```
 
 ## simpcity_username & simpcity_password
