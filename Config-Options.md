@@ -154,7 +154,6 @@ When this is set to true, Cyberdrop-DL will skip downloading any post that is an
 
 When this is set to true, the program will ignore it's cache and do a fresh scrape. The cache currently only applies to Kemono and Coomer.
 
-
 ## ignore_history
 
 When this is set to true, the program will ignore it's download history. It will allow the program to download files it has already downloaded in the past. The download history applies to all sites.
@@ -167,6 +166,10 @@ The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "
 
 
 If you wanted to only download from erome and gfycat links you'd set `only_hosts: ['erome', 'gfycat']`
+
+## skip_coomer_ads
+
+Enabling this will attempt to skip scraping of ads for those who you are not attempting to scrape (ads that were on model feeds)
 
 ## skip_hosts
 
