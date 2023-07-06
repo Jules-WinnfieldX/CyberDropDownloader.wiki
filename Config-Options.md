@@ -33,7 +33,7 @@ To avoid issues credentials should be provided with single quotes:
 
 ## reddit_personal_use_script & reddit_secret
 
-If you want to scrape reddit content, you need to supply all four of these items. You can generate the client id and secret here: https://www.reddit.com/prefs/apps
+If you want to scrape reddit content, you need to supply both these items. You can generate the client id and secret here: https://www.reddit.com/prefs/apps
 
 ```
       reddit_personal_use_script: 'test_client_id'
