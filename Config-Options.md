@@ -17,6 +17,10 @@ Allows you to manually specify the website token used to scrape gofile.
 
 If you have a premium pixeldrain account, you can create an API key to use for downloading with Cyberdrop-DL. You can do that [here](https://pixeldrain.com/user/api_keys). Giving this key to Cyberdrop-DL will allow it to use your premium status to download files for you.
 
+## imgur_client_id
+
+If you want to scrape imgur albums, you need to supply a client id. You will need to generate one here https://api.imgur.com/oauth2/addclient
+
 ## nudostar_username & nudostar_password
 
 You can provide your forum login (required for forum scraping) to the program to allow forum scraping (scrape all the contained links in a thread). 
@@ -25,6 +29,17 @@ To avoid issues credentials should be provided with single quotes:
 ```
       nudostar_password: 'test-password'
       nudostar_username: 'test-account'
+```
+
+## reddit_personal_use_script & reddit_secret & reddit_username & reddit_password
+
+If you want to scrape reddit content, you need to supply all four of these items. You can generate the client id and secret here: https://www.reddit.com/prefs/apps
+
+```
+      reddit_password: 'test-password'
+      reddit_personal_use_script: 'test_client_id'
+      reddit_secret: 'test_reddit_secret
+      reddit_username: 'test-account'
 ```
 
 ## simpcity_username & simpcity_password
@@ -148,7 +163,7 @@ When this is set to true, the program will ignore it's download history. It will
 
 Entries into skip_hosts will tell the program specific sites to exclusively scrape (and subsequently download from). 
 
-The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "coomer.su", "cyberdrop", "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile", "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "jpg.fishing", "jpg.pet", "gallery.deltaporno.com", "kemono.party", "kemono.su", "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg", "saint", "nudostar", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "coomer.su", "cyberdrop", "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile", "hgamecg", "img.kiwi", "imgbox", "imgur", "jpg.church", "jpg.fish", "jpg.fishing", "jpg.pet", "gallery.deltaporno.com", "kemono.party", "kemono.su", "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg", "saint", "reddit", "redd.it", "nudostar", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
 
 
 If you wanted to only download from erome and gfycat links you'd set `only_hosts: ['erome', 'gfycat']`
@@ -157,7 +172,7 @@ If you wanted to only download from erome and gfycat links you'd set `only_hosts
 
 Entries into skip_hosts will tell the program specific sites to ignore while scraping (and subsequently downloading). 
 
-The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "coomer.su", "cyberdrop", "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile", "hgamecg", "img.kiwi", "imgbox", "jpg.church", "jpg.fish", "jpg.fishing", "jpg.pet", "gallery.deltaporno.com", "kemono.party", "kemono.su", "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg", "saint", "nudostar", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
+The current available options for this are: `"anonfiles", "bayfiles", "bunkr", "coomer.party", "coomer.su", "cyberdrop", "cyberfile", "e-hentai", "erome", "fapello", "gfycat", "gofile", "hgamecg", "img.kiwi", "imgbox", "imgur", "jpg.church", "jpg.fish", "jpg.fishing", "jpg.pet", "gallery.deltaporno.com", "kemono.party", "kemono.su", "lovefap", "nsfw.xxx", "pimpandhost", "pixeldrain", "pixl.li", "postimg", "saint", "reddit", "redd.it", "nudostar", "simpcity", "socialmediagirls", "xbunker", "xbunkr"`
 
 
 If you wanted to skip erome and gfycat links you'd set `skip_hosts: ['erome', 'gfycat']`
