@@ -2,6 +2,16 @@
 
 This is a bulk downloader for the [supported sites](https://github.com/Jules-WinnfieldX/CyberDropDownloader/wiki/Supported-Domains). It supports resumable downloading (you can close and reopen the program at any time and it will pick up where it left off), and keeps track of download history so you don't accidentally re-download things (You can turn this off with config or CLI args)
 
+# How to update:
+
+If you are using one of the provided start files, it should do so automatically, if it doesn't open up terminal or command prompt and do the following:
+
+`pip install --upgrade cyberdrop-dl`
+
+if you are on mac you may need to do the following:
+
+`pip3 install --upgrade cyberdrop-dl`
+
 # The screen is flickering when downloading
 
 You can likely blame microsoft for this one and how ancient the traditional command prompt is. If you are windows 10 I highly suggest you install and use Windows Terminal to run Cyberdrop-DL. Terminal is the default on Windows 11. For those on a version of windows lower than windows 10, or for those than don't wish to install a new application, enable `--hide-new-progress` or set `hide_new_progress` to true in the config. This will go back to a more traditional download screen like that which was seen in V3. 
@@ -32,13 +42,3 @@ Filenames are taken from the website you are trying to download from. Blame whoe
 # JDownloader2 Connection:
 
 In JDownloader2, go to settings, then MyJDownloader. Create an account then login, supply the credentials and the device name to Cyberdrop-DL
-
-# How to update:
-
-If you are using one of the provided start files, it should do so automatically, if it doesn't open up terminal or command prompt and do the following:
-
-`pip install --upgrade cyberdrop-dl`
-
-if you are on mac you may need to do the following:
-
-`pip3 install --upgrade cyberdrop-dl`
