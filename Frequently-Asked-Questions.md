@@ -21,6 +21,13 @@ After running Cyberdrop-DL once, you can put in the username and password into t
 *Simpcity is used as an example here.
 Alternatively, If you are running it from the command line you add the --simpcity-username and --simpcity-password arguments. If you are running from a start file you change the line that just says `cyberdrop-dl` to read `cyberdrop-dl --simpcity-username "USERNAME" --simpcity-password "PASSWORD"`
 
+# Are downloads ordered when they are downloaded? Is there a way to order them?
+
+Cyberdrop-DL prioritizes speed above all else. Download order should be considered random, and there is no way for you to change that.
+
+# Why are the filenames the way they are?
+
+Filenames are taken from the website you are trying to download from. Blame whoever uploaded it.
 
 # JDownloader2 Connection:
 
