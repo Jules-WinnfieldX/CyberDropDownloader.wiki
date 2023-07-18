@@ -1,6 +1,6 @@
 # What does this do?
 
-This is a bulk downloader for the [supported sites](https://github.com/Jules-WinnfieldX/CyberDropDownloader/wiki/Supported-Domains). It supports resumable downloading (you can close and reopen the program at any time and it will pick up where it left off), and keeps track of download history so you don't accidentally re-download things (You can turn this off with config or CLI args)
+This is a bulk downloader for the [supported sites](https://github.com/Jules-WinnfieldX/CyberDropDownloader/wiki/Supported-Domains). It supports resumable downloading (you can close and reopen the program at any time and it will pick up where it left off), and keeps track of your download history to avoid downloading files you've already downloaded in the past.
 
 # How to update:
 
@@ -11,6 +11,10 @@ If you are using one of the provided start files, it should do so automatically,
 if you are on mac you may need to do the following:
 
 `pip3 install --upgrade cyberdrop-dl`
+
+# Why are all the files skipped / how do I redownload files?
+
+By default Cyberdrop-DL keeps track of your download history and will skip all files that you've downloaded in the past to avoid duplicates. You can turn off the behavior by using the --ignore-history cli arg, or ignore_history in the config.
 
 # The screen is flickering when downloading
 
