@@ -27,32 +27,13 @@ This is most often caused by python not being included on path. Make sure you ti
 If you are on mac, you may have to follow the steps on this page:
 https://techpp.com/2021/09/08/set-path-variable-in-macos-guide/
 
+
 # How do I add my forum login details to the program?
 
 After running Cyberdrop-DL once, you can put in the username and password into the config.yaml file, and change Apply_Config to true.
 
-*socialmediagirls is used as an example here.
-Alternatively, If you are running it from the command line you add the --socialmediagirls-username and --socialmediagirls-password arguments. If you are running from a start file you change the line that just says `cyberdrop-dl` to read `cyberdrop-dl --socialmediagirls-username "USERNAME" --socialmediagirls-password "PASSWORD"`
-
-# How do I get the XF_Session cookie value for SimpCity forum scraping?
-
-You will need a cookie exporting tool for your browser. In this instance I'm going to use CookieBro (available here: [FireFox](https://addons.mozilla.org/en-CA/firefox/addon/cookiebro/), [Chrome](https://chrome.google.com/webstore/detail/cookiebro/lpmockibcakojclnfmhchibmdpmollgn))
-
-**You are going to open SimpCity in your browser, make sure you are logged in**. You are then going to click the CookieBro icon, and click "Cookie Editor"
-![cookie-editor](https://imgur.com/FVUWkbH)
-
-In the editor tab, you are going to search for SimpCity
-![Search for SC](https://imgur.com/2tGZ3mM)
-
-You are going to right click the SimpCity line, and click export cookie. 
-![Export Cookie](https://imgur.com/2jHkhMJ)
-
-Open the file that downloads.
-![Open File](https://imgur.com/QSyqp2m)
-
-Scroll down till you see this section, then copy the Value to your Cyberdrop-DL config file.
-![Copy value](https://imgur.com/8uGfRbF)
-
+*Simpcity is used as an example here.
+Alternatively, If you are running it from the command line you add the --simpcity-username and --simpcity-password arguments. If you are running from a start file you change the line that just says `cyberdrop-dl` to read `cyberdrop-dl --simpcity-username "USERNAME" --simpcity-password "PASSWORD"`
 
 # Are downloads ordered when they are downloaded? Is there a way to order them?
 
