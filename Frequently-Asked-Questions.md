@@ -39,13 +39,13 @@ Alternatively, If you are running it from the command line you add the --socialm
 You will need a cookie exporting tool for your browser. In this instance I'm going to use CookieBro (available here: [FireFox](https://addons.mozilla.org/en-CA/firefox/addon/cookiebro/), [Chrome](https://chrome.google.com/webstore/detail/cookiebro/lpmockibcakojclnfmhchibmdpmollgn))
 
 **You are going to open SimpCity in your browser, make sure you are logged in**. You are then going to click the CookieBro icon, and click "Cookie Editor"
-![cookie-editor]([url=https://jpeg.pet/img/Y30t6La][img]https://simp4.jpg.church/Cookie-Editor-Locationbe3a74cbc0c95d2d.md.png[/img][/url])
+![cookie-editor](https://simp4.jpg.church/Cookie-Editor-Locationbe3a74cbc0c95d2d.md.png)
 
 In the editor tab, you are going to search for SimpCity
 ![Search for SC](https://simp4.jpg.church/Search_SCf9ad8bbccad7a9ec.md.png)
 
 You are going to right click the SimpCity line, and click export cookie. 
-![Export Cookie](]https://simp6.jpg.church/images2/Export-Cookie41a4a56414c56e9e.md.png)
+![Export Cookie](https://simp6.jpg.church/images2/Export-Cookie41a4a56414c56e9e.md.png)
 
 Open the file that downloads.
 ![Open File](https://simp4.jpg.church/Open-Fileeb5f92aa3a301bb9.md.png)
