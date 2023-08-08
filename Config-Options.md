@@ -40,15 +40,9 @@ If you want to scrape reddit content, you need to supply both these items. You c
       reddit_secret: 'test_reddit_secret
 ```
 
-## simpcity_username & simpcity_password
+## simpcity_xf_session_cookie
 
-You can provide your forum login (required for forum scraping) to the program to allow forum scraping (scrape all the contained links in a thread). 
-
-To avoid issues credentials should be provided with single quotes:
-```
-      simpcity_password: 'test-password'
-      simpcity_username: 'test-account'
-```
+You need to provide a xf_session cookie in order to scrape simpcity forum threads. You can find out how to get one here: https://github.com/Jules-WinnfieldX/CyberDropDownloader/wiki/Frequently-Asked-Questions#how-do-i-get-the-xf_session-cookie-value-for-simpcity-forum-scraping
 
 
 ## socialmediagirls_username & socialmediagirls_password
