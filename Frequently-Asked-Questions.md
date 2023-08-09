@@ -36,9 +36,7 @@ Alternatively, If you are running it from the command line you add the --socialm
 
 # How do I get the XF_Session cookie value for SimpCity forum scraping?
 
-NOTE:
-
-**Ensure that the IP address you used to create your cookie is the same one you're using for downloading. This is particularly important if you're using a different machine for your scraping. If you continue to have problems, you could attempt to match your user agent in the configuration with the one that was used to generate the cookie, or vice versa.**
+NOTE: **Ensure that the IP address you used to create your cookie is the same one you're using for downloading. This is particularly important if you're using a different machine for your scraping. If you continue to have problems, you could attempt to match your user agent in the configuration with the one that was used to generate the cookie, or vice versa.**
 
 
 You will need a cookie exporting tool for your browser. In this instance I'm going to use CookieBro (available here: [FireFox](https://addons.mozilla.org/en-CA/firefox/addon/cookiebro/), [Chrome](https://chrome.google.com/webstore/detail/cookiebro/lpmockibcakojclnfmhchibmdpmollgn))
