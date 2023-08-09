@@ -46,7 +46,7 @@ In the editor tab, you are going to search for SimpCity
 
 ![Search for SC](https://i.imgur.com/2tGZ3mM.png)
 
-You are going to right click the SimpCity line, and click export cookie. 
+You are going to right click the **SimpCity.su line (not *.simpcity.su, not www.simpcity.su)**, and click export cookie. 
 
 ![Export Cookie](https://i.imgur.com/2jHkhMJ.png)
 
