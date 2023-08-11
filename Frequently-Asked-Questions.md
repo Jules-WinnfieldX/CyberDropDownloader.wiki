@@ -34,7 +34,7 @@ After running Cyberdrop-DL once, you can put in the username and password into t
 *socialmediagirls is used as an example here.
 Alternatively, If you are running it from the command line you add the --socialmediagirls-username and --socialmediagirls-password arguments. If you are running from a start file you change the line that just says `cyberdrop-dl` to read `cyberdrop-dl --socialmediagirls-username "USERNAME" --socialmediagirls-password "PASSWORD"`
 
-# How do I get the XF_Session cookie value for SimpCity forum scraping?
+# How do I get the XF_User cookie value for SimpCity forum scraping?
 
 NOTE: **Ensure that the IP address you used to create your cookie is the same one you're using for downloading. This is particularly important if you're using a different machine for your scraping. If you continue to have problems, you could attempt to match your user agent in the configuration with the one that was used to generate the cookie, or vice versa.**
 
@@ -52,6 +52,8 @@ In the editor tab, you are going to search for SimpCity
 You are going to expand the **SimpCity.su line (not \*.simpcity.su, not www.simpcity.su)** with the little triangle, click on XF_User and copy the value. Which in the picture below is "COPY_THIS". 
 
 ![Export Cookie](https://i.imgur.com/xkNs4PI.png)
+
+You'll either add this to the config file, or you'll use it with --simpcity-xf-user-cookie
 
 
 # Are downloads ordered when they are downloaded? Is there a way to order them?
