@@ -5,7 +5,7 @@ You can read more about all of these options [here](https://github.com/Jules-Win
 
 ```
 $ cyberdrop-dl -h
-usage: cyberdrop-dl [-h] [-V] [-i INPUT_FILE] [-o OUTPUT_FOLDER] [--log-file LOG_FILE] [--threads THREADS] [--attempts ATTEMPTS] [--include-id] [--exclude-videos] [--exclude-images] [--exclude-audio] [--exclude-other] [--ignore-history] [--simpcity-username "USERNAME"] [--simpcity-password "PASSWORD"] [--skip SITE] [link ...]
+usage: cyberdrop-dl [-h] [-V] [-i INPUT_FILE] [-o OUTPUT_FOLDER] [--log-file LOG_FILE] [--threads THREADS] [--attempts ATTEMPTS] [--include-id] [--exclude-videos] [--exclude-images] [--exclude-audio] [--exclude-other] [--ignore-history] [--skip SITE] [link ...]
 
 Bulk downloader for multiple file hosts
 
@@ -85,7 +85,7 @@ optional arguments:
 --reddit-secret                 client secret for reddit
 --nudostar-username             username to login to nudostar
 --nudostar-password             password to login to nudostar
---simpcity-xf-session-cookie    session cookie to login to simpcity
+--simpcity-xf-user-cookie       user cookie to login to simpcity
 --socialmediagirls-username     username to login to socialmediagirls
 --socialmediagirls-password     password to login to socialmediagirls
 --xbunker-username              username to login to xbunker
