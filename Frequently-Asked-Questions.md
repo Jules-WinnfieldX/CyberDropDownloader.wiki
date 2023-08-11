@@ -49,7 +49,7 @@ In the editor tab, you are going to search for SimpCity
 
 ![Search for SC](https://i.imgur.com/2tGZ3mM.png)
 
-You are going to expand the **SimpCity.su line (not *.simpcity.su, not www.simpcity.su)** with the little triangle, click on XF_User and copy the value. Which in the picture below is "COPY_THIS". 
+You are going to expand the **SimpCity.su line (not \*.simpcity.su, not www.simpcity.su)** with the little triangle, click on XF_User and copy the value. Which in the picture below is "COPY_THIS". 
 
 ![Export Cookie](https://i.imgur.com/xkNs4PI.png)
 
