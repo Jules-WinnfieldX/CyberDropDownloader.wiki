@@ -34,24 +34,6 @@ After running Cyberdrop-DL once, you can put in the username and password into t
 *socialmediagirls is used as an example here.
 Alternatively, If you are running it from the command line you add the --socialmediagirls-username and --socialmediagirls-password arguments. If you are running from a start file you change the line that just says `cyberdrop-dl` to read `cyberdrop-dl --socialmediagirls-username "USERNAME" --socialmediagirls-password "PASSWORD"`
 
-# How do I get the XF_User cookie value for SimpCity forum scraping?
-
-You will need a cookie exporting tool for your browser. In this instance I'm going to use CookieBro (available here: [FireFox](https://addons.mozilla.org/en-CA/firefox/addon/cookiebro/), [Chrome](https://chrome.google.com/webstore/detail/cookiebro/lpmockibcakojclnfmhchibmdpmollgn))
-
-**You are going to open SimpCity in your browser, make sure you are logged in**. You are then going to click the CookieBro icon, and click "Cookie Editor"
-
-![cookie-editor](https://i.imgur.com/FVUWkbH.png)
-
-In the editor tab, you are going to search for SimpCity
-
-![Search for SC](https://i.imgur.com/2tGZ3mM.png)
-
-You are going to expand the **SimpCity.su line (not \*.simpcity.su, not www.simpcity.su)** with the little triangle, click on XF_User and copy the value. Which in the picture below is "COPY_THIS". 
-
-![Export Cookie](https://i.imgur.com/xkNs4PI.png)
-
-You'll either add this to the config file, or you'll use it with --simpcity-xf-user-cookie
-
 
 # Are downloads ordered when they are downloaded? Is there a way to order them?
 
